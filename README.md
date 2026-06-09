@@ -5,7 +5,7 @@
   1. Create a repository whose name EXACTLY matches your username
      (e.g. github.com/jdoe  ->  repo named  "jdoe").
   2. Drop BOTH files in it:  README.md  and  mandala.svg
-  3. Replace every ALL-CAPS placeholder below (YOUR_NAME, YOUR_USERNAME, …).
+  3. Replace every ALL-CAPS placeholder below (Mina, tancogito, …).
   The mandala animates on github.com automatically — no setup needed.
   ────────────────────────────────────────────────────────────
 -->
@@ -16,7 +16,7 @@
 
 <br/>
 
-# YOUR_NAME
+# Mina
 
 ###### · software engineer · quiet builder · perpetual student ·
 
@@ -74,12 +74,12 @@ care about, and what you are slowly getting better at. For example:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F6F6A&text_color=6FA694&icon_color=C6A871&hide=contribs" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=2F6F6A&text_color=6FA694&langs_count=8" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tancogito&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F6F6A&text_color=6FA694&icon_color=C6A871&hide=contribs" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tancogito&layout=compact&hide_border=true&bg_color=00000000&title_color=2F6F6A&text_color=6FA694&langs_count=8" alt="Top languages" />
 
 <br/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=00000000&ring=2F6F6A&fire=C6A871&currStreakLabel=2F6F6A&sideLabels=6FA694&dates=A7C6BA&currStreakNum=6FA694&sideNums=6FA694&dayLabels=6FA694" alt="Contribution streak" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=tancogito&hide_border=true&background=00000000&ring=2F6F6A&fire=C6A871&currStreakLabel=2F6F6A&sideLabels=6FA694&dates=A7C6BA&currStreakNum=6FA694&sideNums=6FA694&dayLabels=6FA694" alt="Contribution streak" />
 
 </div>
 
@@ -103,6 +103,6 @@ care about, and what you are slowly getting better at. For example:
 <br/><br/>
 
 <!-- Optional, gently understated visitor count — delete if you'd rather not. -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=2F6F6A&label=visitors" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=tancogito&style=flat-square&color=2F6F6A&label=visitors" alt="Profile views" />
 
 </div>
