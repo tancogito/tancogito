@@ -1,0 +1,237 @@
+<svg viewBox="0 0 800 800" width="800" height="800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Animated meditative mandala">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#C6A871" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#6FA694" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2F6F6A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="seed" cx="50%" cy="42%" r="60%">
+      <stop offset="0%"  stop-color="#C6A871"/>
+      <stop offset="60%" stop-color="#CE8E73"/>
+      <stop offset="100%" stop-color="#2F6F6A"/>
+    </radialGradient>
+    <path id="slim"  d="M400,102 C384,84.08 384,44.4 400,38 C416,44.4 416,84.08 400,102 Z"/>
+    <path id="lotus" d="M400,250 C354,216 354,166 400,150 C446,166 446,216 400,250 Z"/>
+    <path id="dropS" d="M400,322 C374,289 385.7,262 400,262 C414.3,262 426,289 400,322 Z"/>
+    <path id="dia"   d="M400,108 L412,126 L400,144 L388,126 Z"/>
+    <path id="core"  d="M400,378 C380,364.2 380,340.28 400,332 C420,340.28 420,364.2 400,378 Z"/>
+    <circle id="dotS" cx="400" cy="22" r="3.4"/>
+    <circle id="dotM" cx="400" cy="260" r="3.0"/>
+  </defs>
+  <circle cx="400" cy="400" r="300" fill="url(#halo)">
+    <animate attributeName="r" values="290;320;290" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="400" cy="400" r="385" fill="none" stroke="#2F6F6A" stroke-width="1" opacity="0.45"/>
+  <circle cx="400" cy="400" r="248" fill="none" stroke="#6FA694" stroke-width="1" opacity="0.4"/>
+  <circle cx="400" cy="400" r="143" fill="none" stroke="#6FA694" stroke-width="1" opacity="0.35"/>
+  <g opacity="0.85">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 400 400" to="360 400 400" dur="140s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#dotS" transform="rotate(0 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(6.43 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(12.86 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(19.29 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(25.71 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(32.14 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(38.57 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(45 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(51.43 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(57.86 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(64.29 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(70.71 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(77.14 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(83.57 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(90 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(96.43 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(102.86 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(109.29 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(115.71 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(122.14 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(128.57 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(135 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(141.43 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(147.86 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(154.29 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(160.71 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(167.14 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(173.57 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(180 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(186.43 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(192.86 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(199.29 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(205.71 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(212.14 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(218.57 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(225 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(231.43 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(237.86 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(244.29 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(250.71 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(257.14 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(263.57 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(270 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(276.43 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(282.86 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(289.29 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(295.71 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(302.14 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(308.57 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(315 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(321.43 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(327.86 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(334.29 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(340.71 400 400)" fill="#C6A871"/>
+      <use href="#dotS" transform="rotate(347.14 400 400)" fill="#CBD9D3"/>
+      <use href="#dotS" transform="rotate(353.57 400 400)" fill="#C6A871"/>
+  </g>
+  <g opacity="0.55">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 400 400" to="0 400 400" dur="120s" repeatCount="indefinite"/>
+    <circle cx="400" cy="400" r="366" fill="none" stroke="#2F6F6A" stroke-width="1.6" stroke-dasharray="1 11" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.92">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 400 400" to="0 400 400" dur="110s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#slim" transform="rotate(0 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(15 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(30 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(45 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(60 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(75 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(90 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(105 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(120 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(135 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(150 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(165 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(180 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(195 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(210 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(225 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(240 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(255 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(270 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(285 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(300 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(315 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(330 400 400)" fill="#6FA694" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+      <use href="#slim" transform="rotate(345 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.8" stroke-opacity="0.5"/>
+  </g>
+  <g opacity="0.5">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 400 400" to="360 400 400" dur="95s" repeatCount="indefinite"/>
+    <circle cx="400" cy="400" r="296" fill="none" stroke="#C6A871" stroke-width="1.4" stroke-dasharray="2 9" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.9">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 400 400" to="360 400 400" dur="85s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#dia" transform="rotate(0 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(11.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(22.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(33.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(45 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(56.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(67.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(78.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(90 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(101.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(112.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(123.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(135 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(146.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(157.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(168.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(180 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(191.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(202.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(213.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(225 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(236.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(247.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(258.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(270 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(281.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(292.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(303.75 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(315 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(326.25 400 400)" fill="#CE8E73"/>
+      <use href="#dia" transform="rotate(337.5 400 400)" fill="#C6A871"/>
+      <use href="#dia" transform="rotate(348.75 400 400)" fill="#CE8E73"/>
+  </g>
+  <g opacity="0.95">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 400 400" to="0 400 400" dur="160s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#lotus" transform="rotate(0 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(30 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(60 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(90 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(120 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(150 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(180 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(210 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(240 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(270 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(300 400 400)" fill="#2F6F6A" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+      <use href="#lotus" transform="rotate(330 400 400)" fill="#6FA694" stroke="#A7C6BA" stroke-width="1" stroke-opacity="0.5"/>
+  </g>
+  <g opacity="0.8">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 400 400" to="360 400 400" dur="70s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#dotM" transform="rotate(0 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(15 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(30 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(45 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(60 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(75 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(90 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(105 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(120 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(135 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(150 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(165 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(180 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(195 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(210 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(225 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(240 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(255 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(270 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(285 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(300 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(315 400 400)" fill="#6E93B5"/>
+      <use href="#dotM" transform="rotate(330 400 400)" fill="#A7C6BA"/>
+      <use href="#dotM" transform="rotate(345 400 400)" fill="#6E93B5"/>
+  </g>
+  <g opacity="0.92">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 400 400" to="0 400 400" dur="90s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#dropS" transform="rotate(0 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(22.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(45 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(67.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(90 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(112.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(135 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(157.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(180 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(202.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(225 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(247.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(270 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(292.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(315 400 400)" fill="#A7C6BA" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+      <use href="#dropS" transform="rotate(337.5 400 400)" fill="#6E93B5" stroke="#2F6F6A" stroke-width="0.7" stroke-opacity="0.5"/>
+  </g>
+  <g opacity="0.95">
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 400 400" to="360 400 400" dur="120s" repeatCount="indefinite" calcMode="linear"/>
+      <use href="#core" transform="rotate(0 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(45 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(90 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(135 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(180 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(225 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(270 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+      <use href="#core" transform="rotate(315 400 400)" fill="#C6A871" stroke="#CE8E73" stroke-width="0.8" stroke-opacity="0.6"/>
+  </g>
+  <g>
+    <circle cx="400" cy="400" r="22" fill="url(#seed)">
+      <animate attributeName="r" values="20;24;20" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    </circle>
+    <circle cx="400" cy="400" r="8" fill="#CBD9D3" opacity="0.9">
+      <animate attributeName="r" values="7;9;7" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
