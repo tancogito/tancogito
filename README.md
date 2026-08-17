@@ -18,7 +18,7 @@
 
 # Mina Tan
 
-###### · software engineer · quiet builder · perpetual student ·
+###### · developer · builder · perpetual student ·
 
 <sub>I like calm code, small tools, and problems worth sitting with.</sub>
 
