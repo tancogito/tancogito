@@ -16,7 +16,7 @@
 
 <br/>
 
-# Mina
+# Mina Tan
 
 ###### · software engineer · quiet builder · perpetual student ·
 
