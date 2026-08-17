@@ -18,9 +18,9 @@
 
 # Mina Tan
 
-###### · developer · builder · perpetual student ·
+###### · builder · developer · perpetual student ·
 
-<sub>I like calm code, small tools, and problems worth sitting with.</sub>
+<sub>Build right habits & Stay Productive even when it gets hard, for problems worth sitting with.</sub>
 
 <br/>
 
